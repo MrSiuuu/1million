@@ -1,0 +1,46 @@
+# ─── Python (backend) ───
+backend/.venv/
+backend/venv/
+backend/**/__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ─── Node / Vite (frontend) ───
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ─── Variables d’environnement (secrets : ne jamais committer) ───
+.env
+.env.local
+.env.*.local
+**/.env.local
+**/.env.*.local
+
+# Si un jour tu mets des clés API dans .env.production, décommente la ligne suivante :
+# frontend/.env.production
+
+# ─── OS & éditeurs ───
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ─── Logs & temporaires ───
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Fichiers temporaires / extraits locaux (optionnel)
+_cahier_extract.txt

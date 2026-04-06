@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#app {
+  @apply min-h-screen bg-ring-bg text-ring-text antialiased;
+}
+
+/* Halo pulsant token actif */
+@keyframes halo-pulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 4px currentColor) drop-shadow(0 0 8px currentColor);
+    opacity: 1;
+  }
+  50% {
+    filter: drop-shadow(0 0 12px currentColor) drop-shadow(0 0 20px currentColor);
+    opacity: 0.95;
+  }
+}
+
+.ring-token-active {
+  animation: halo-pulse 1.2s ease-in-out infinite;
+}
+
+/* Arc cible : recherche en cours */
+@keyframes arc-shimmer {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.arc-loading {
+  animation: arc-shimmer 1s ease-in-out infinite;
+}
+
+/* Slide résultat */
+.slide-down-enter-active,
+.slide-down-leave-active {
+  transition: all 0.35s ease;
+}
+.slide-down-enter-from,
+.slide-down-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+/* Modal */
+.modal-enter-active,
+.modal-leave-active {
+  transition: opacity 0.25s ease;
+}
+.modal-enter-from,
+.modal-leave-to {
+  opacity: 0;
+}
+.modal-content-enter-active {
+  transition: all 0.3s ease;
+}
+.modal-content-enter-from {
+  opacity: 0;
+  transform: translateY(16px);
+}
